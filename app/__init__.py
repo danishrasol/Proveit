@@ -1,0 +1,1 @@
+"""ProveIt FastAPI application package."""
